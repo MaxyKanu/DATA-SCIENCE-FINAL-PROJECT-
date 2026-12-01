@@ -1,0 +1,4 @@
+model,true_no,false_yes,false_no,true_yes
+Majority baseline,42,0,43,0
+Demographics,23,19,16,27
+Demographics plus digital indicators,26,16,17,26

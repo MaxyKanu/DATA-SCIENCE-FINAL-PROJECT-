@@ -1,0 +1,27 @@
+{
+  "features": [
+    "age",
+    "female",
+    "educ",
+    "inc_q",
+    "urbanicity",
+    "ever_read_text",
+    "phone_has_lock"
+  ],
+  "survey_year": 2024,
+  "split_seed": 42,
+  "sample_n": 423,
+  "training_n": 338,
+  "test_n": 85,
+  "sklearn_version": "1.9.1",
+  "threshold": 0.5,
+  "population": "Respondents with definite mobile-saving, phone-lock and text-reading answers",
+  "limitations": [
+    "Self-reported experience and practice",
+    "Selected available-response sample",
+    "Single holdout with no external validation",
+    "Cross-sectional associations",
+    "No validated overall literacy score",
+    "Original model uses a different sample"
+  ]
+}

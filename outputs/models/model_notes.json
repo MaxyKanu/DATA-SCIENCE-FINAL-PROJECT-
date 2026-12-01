@@ -1,0 +1,21 @@
+{
+  "features": [
+    "age",
+    "female",
+    "educ",
+    "inc_q",
+    "urbanicity"
+  ],
+  "survey_year": 2024,
+  "split_seed": 42,
+  "training_n": 386,
+  "test_n": 97,
+  "sklearn_version": "1.9.1",
+  "population": "Respondents with definite mobile-money saving answers",
+  "limitations": [
+    "Cross-sectional associations",
+    "Question routing limits coverage",
+    "Single holdout with no external validation",
+    "No comprehensive literacy score; cash-payment trust is outside this model"
+  ]
+}
